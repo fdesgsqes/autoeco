@@ -13,3 +13,7 @@ Run `zsh build.command` with Xcode command line tools installed. The script runs
 AutoEco active le mode économie sous le seuil choisi (30 % par défaut). Lancez `zsh build.command` puis déplacez `.build/AutoEco.app` dans Applications.
 
 Pour automatiser les changements, examinez puis lancez `zsh authorize.command` sans sudo. Après validation administrateur, tout programme de votre session pourra modifier ces deux réglages sans mot de passe. Notez vos réglages avant installation. [Retirer la règle et l’application](Désinstallation.md).
+
+## Licence
+
+[MIT](LICENSE) © 2026 fdesgsqes. Vous pouvez utiliser, modifier et redistribuer le code, y compris à des fins commerciales, en conservant la mention de copyright et le texte de la licence. Les composants tiers restent soumis à leurs licences respectives.
