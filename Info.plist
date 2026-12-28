@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>AutoEco</string>
+<key>CFBundleName</key><string>AutoEco</string>
+<key>CFBundleIdentifier</key><string>fr.local.AutoEco</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>AutoEco.icns</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
+<key>CFBundleDevelopmentRegion</key><string>fr</string>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>LSMinimumSystemVersion</key><string>27.0</string>
+</dict></plist>
